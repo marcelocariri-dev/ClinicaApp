@@ -7,7 +7,7 @@ using MediatR;
 using CLINAPP.ClinicaAplication.Commands;
 using CLINAPP.ClinicaAPI;
 
-namespace CLINAPP.ClinicaAplication.Commands
+namespace CLINAPP.ClinicaAplication.RecursosHumanos.Commands
 
 {
     public class FuncionarioCommand: IRequest<int>

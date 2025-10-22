@@ -9,7 +9,7 @@ using CLINAPP.ClinicaContext;
 
 
 
-namespace CLINAPP.ClinicaAplication.Commands
+namespace CLINAPP.ClinicaAplication.RecursosHumanos.Commands
 {
     public class FuncionarioHandler : IRequestHandler<FuncionarioCommand, int>
     {

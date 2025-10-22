@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CLINAPP")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+899aefadbd8cea15ac559b48355f98fe7b5dc14d")]
 [assembly: System.Reflection.AssemblyProductAttribute("CLINAPP")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CLINAPP")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

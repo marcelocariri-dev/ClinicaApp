@@ -11,7 +11,7 @@ namespace CLINAPP.ClinicaDomain
 
         public int Id { get; set; }
 
-        public string Nome { get; set; }
+        public string? Nome { get; set; }
 
         public string Tipo { get; set; }
 
@@ -26,7 +26,20 @@ namespace CLINAPP.ClinicaDomain
             this.Tipo = GetType().Name;
 
         }
+
+
+        public void AtualizarFuncionário(string nome, string tipo, int lojaOrigem, int usuárioid, bool desativado)
+        {
+            Nome = nome;
+            Tipo = tipo;
+            LojaOrigem = lojaOrigem;
+            Usuárioid = usuárioid;
+            Desativado = desativado;
+        }
+
     }
+
+
 
     public class Medico : Funcionario
     {
